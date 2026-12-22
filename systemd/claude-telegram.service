@@ -1,0 +1,11 @@
+[Unit]
+Description=Control por Telegram de los avisos de Claude Code (/on, /off, /estado)
+ConditionPathExists=%h/.config/claude-telegram/config
+
+[Service]
+ExecStart=%h/.claude/hooks/telegram-notify.sh listen
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,4 @@
+# El token del bot vive en ~/.config/claude-telegram/config, nunca aquí
+config
+*.log
+*.bak*
